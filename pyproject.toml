@@ -1,0 +1,12 @@
+[project]
+name = "the-equity-oracle"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastmcp>=3.2.4",
+    "mcp[cli]>=1.27.0",
+    "pandas>=3.0.2",
+    "yfinance>=1.3.0",
+]

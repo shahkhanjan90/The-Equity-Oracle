@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "EquityOracle": {
+      "command": "python",
+      "args": ["oracle_server.py"],
+      "env": {}
+    }
+  }
+}

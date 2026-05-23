@@ -1,0 +1,30 @@
+{
+  "name": "EquityOracle",
+  "version": "0.1.0",
+  "description": "An MCP server for portfolio management and live stock price retrieval",
+  "tools": [
+    {
+      "name": "get_portfolio_summary",
+      "description": "Reads the local portfolio CSV and returns the holdings.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      }
+    },
+    {
+      "name": "get_live_price",
+      "description": "Fetches the latest market price for a given ticker (e.g., RELIANCE.NS).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "ticker": {
+            "type": "string",
+            "description": "The stock ticker symbol (e.g., RELIANCE.NS, INFY.NS)"
+          }
+        },
+        "required": ["ticker"]
+      }
+    }
+  ]
+}
